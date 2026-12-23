@@ -6,7 +6,6 @@ module.exports = app => {
     router.get('/', controller.home.index);
     router.get('/api/courses', controller.course.list);
     router.get('/api/courses/:id', controller.course.detail);
-    router.get('/api/task-profiles', controller.task.profiles);
+    router.get('/api/task-profiles', controller.profile.listStudents);
     router.get('/api/tasks', controller.task.list);
-    router.post('/api/tasks', controller.task.create);
 };

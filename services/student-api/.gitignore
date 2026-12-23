@@ -3,6 +3,7 @@ npm-debug.log
 yarn-error.log
 node_modules/
 *-lock.json
+!package-lock.json
 *-lock.yaml
 yarn.lock
 coverage/

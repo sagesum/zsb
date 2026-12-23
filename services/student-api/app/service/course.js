@@ -8,7 +8,6 @@ class CourseService extends Service {
         );
         return rows;
     }
-
     async detail(id) {
         const [ rows ] = await pool.execute(
             `SELECT c.id, c.name, d.summary, d.lesson_title AS lessonTitle, d.lesson,
@@ -25,6 +24,7 @@ class CourseService extends Service {
             [ id ]
         );
         return { ...course, questions };
+
     }
 }
 

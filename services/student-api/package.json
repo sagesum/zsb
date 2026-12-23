@@ -1,5 +1,5 @@
 {
-  "name": "api",
+  "name": "student-api",
   "version": "1.0.0",
   "description": "",
   "private": true,
@@ -21,16 +21,14 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "egg-scripts start --daemon --title=egg-server-api",
-    "stop": "egg-scripts stop --title=egg-server-api",
-    "dev": "egg-bin dev",
+    "start": "egg-scripts start --daemon --port=7002 --title=egg-server-student-api",
+    "stop": "egg-scripts stop --title=egg-server-student-api",
+    "dev": "node --env-file=.env ./node_modules/egg-bin/dist/bin/cli.js dev --port=7002",
     "test": "npm run lint -- --fix && npm run test:local",
     "test:local": "egg-bin test",
     "cov": "egg-bin cov",
     "lint": "eslint .",
-    "ci": "npm run lint && npm run cov",
-    "dev:local": "node --env-file=.env ./node_modules/egg-bin/dist/bin/cli.js dev",
-    "init:tasks": "node --env-file=.env scripts/init-tasks.js"
+    "ci": "npm run lint && npm run cov"
   },
   "repository": {
     "type": "git",
